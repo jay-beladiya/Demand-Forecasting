@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE_%,sMAPE_%
+ets_holt_winters,42.03,50.96,46.21,35.79
+sarimax_weekly,45.29,52.32,51.41,38.29
+seasonal_naive,51.93,62.67,55.68,41.77
